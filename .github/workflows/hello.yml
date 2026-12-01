@@ -1,0 +1,18 @@
+#Workflow
+
+name: Hello
+
+#on tells when the workflow runs
+on: 
+  workflow_dispatch: 
+#jobs tells what workflow should do
+#jobs is an object so needs indentation 
+jobs:
+  #say hello is first job
+  Say-Hello:
+     #creates an ephermal(will exist onky till job is execued once complete wil be deleted)
+    runs-on: ubuntu-latest
+    #That ephermal container will have teps to execute, name teps and use run to execute
+    steps:
+      - name: say hello to all
+        run: echo "Hello All"
