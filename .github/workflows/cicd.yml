@@ -1,8 +1,9 @@
 # workflow
 name: ci-cd workflow
 
-on: workflow_dispatch
-
+on:
+  workflow_dispatch:
+    
 jobs:
   code:
    runs-on: ubuntu-latest
