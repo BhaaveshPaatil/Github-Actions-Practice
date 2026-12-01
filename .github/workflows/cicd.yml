@@ -9,12 +9,12 @@ jobs:
    runs-on: ubuntu-latest
    steps:
      - name: Clone the code
-       run : echo "Cloning the code
+       run : echo "Cloning the code"
        
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Bhuild the Code
+      - name: Build the Code
         run: echo "Building the code"  
         
   test:
