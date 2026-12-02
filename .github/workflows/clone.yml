@@ -3,8 +3,8 @@ name: Testing linter and git clone
 
 on:
   push:
-# This will check in all python files in that directory  
     paths: "*.py"
+# This will check in all python files in that directory  
 
 jobs:
   code:
