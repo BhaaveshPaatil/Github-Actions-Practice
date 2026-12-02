@@ -12,7 +12,7 @@ jobs:
     steps:
       - name: Clone the code
       # Use to clone the repo from same folder i.e directory
-        uses: actions/checkout@v7
+        uses: actions/checkout@v4
 #We want to use linter, for that install dependencies 
       - name: Check Linter
         run: pip install ruff
