@@ -1,5 +1,6 @@
 # fun commenting
 # Hello This is app.py testing file
+# Testing auto trigger
 
 year = int(input("Enter a year: "))
 
