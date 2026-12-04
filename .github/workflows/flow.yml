@@ -1,0 +1,22 @@
+# workkflow
+
+name: workflow
+
+on:
+  push:
+    paths: "*.py"
+
+jobs:
+  code-linting:
+    runs-on: ubuntu-latest
+    steps:
+      - name: git clone
+        uses: actions/checkout@v7
+        # install linter tool and package
+      - name: add linter
+        run: pip install ruff
+         # check the code for linter    
+      - name: check file for linting
+        run: ruff check .
+        
+    
